@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">ThungRacThongMinh</string>
+    <string name="widget_title_preview">Thùng Rác DATN</string>
+    <string name="widget_fill_preview">Mức rác: --%</string>
+    <string name="widget_weight_preview">Cân nặng: --</string>
+</resources>

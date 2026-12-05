@@ -1,0 +1,41 @@
+package com.datn.thungracthongminh.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Appliance Control: recycled-polymer neutrals, signal orange, service green.
+val InstrumentLightPrimary = Color(0xFF9A3416)
+val InstrumentLightOnPrimary = Color(0xFFFFFFFF)
+val InstrumentLightPrimaryContainer = Color(0xFFFFDBCF)
+val InstrumentLightOnPrimaryContainer = Color(0xFF3A0B00)
+val InstrumentLightSecondary = Color(0xFF356859)
+val InstrumentLightOnSecondary = Color(0xFFFFFFFF)
+val InstrumentLightSecondaryContainer = Color(0xFFCFEADD)
+val InstrumentLightOnSecondaryContainer = Color(0xFF082118)
+val InstrumentLightBackground = Color(0xFFF0F3F1)
+val InstrumentLightSurface = Color(0xFFFAFCFA)
+val InstrumentLightSurfaceMuted = Color(0xFFE1E7E3)
+val InstrumentLightText = Color(0xFF17201C)
+val InstrumentLightTextMuted = Color(0xFF4E5B55)
+val InstrumentLightBorder = Color(0xFFC2CBC5)
+val InstrumentLightOutline = Color(0xFF6D7972)
+
+val InstrumentDarkPrimary = Color(0xFFFFB59C)
+val InstrumentDarkOnPrimary = Color(0xFF5B1903)
+val InstrumentDarkPrimaryContainer = Color(0xFF7B260D)
+val InstrumentDarkOnPrimaryContainer = Color(0xFFFFDACE)
+val InstrumentDarkSecondary = Color(0xFF9CD1BF)
+val InstrumentDarkOnSecondary = Color(0xFF06372B)
+val InstrumentDarkSecondaryContainer = Color(0xFF1D5143)
+val InstrumentDarkOnSecondaryContainer = Color(0xFFC8EFDF)
+val InstrumentDarkBackground = Color(0xFF171B19)
+val InstrumentDarkSurface = Color(0xFF1D2320)
+val InstrumentDarkSurfaceMuted = Color(0xFF29312D)
+val InstrumentDarkText = Color(0xFFE7ECE9)
+val InstrumentDarkTextMuted = Color(0xFFBAC5BF)
+val InstrumentDarkBorder = Color(0xFF414B46)
+val InstrumentDarkOutline = Color(0xFF8C9891)
+
+val StatusGreen = Color(0xFF18744B)
+val StatusGreenDark = Color(0xFF74D3A0)
+val StatusRed = Color(0xFFA52A25)
+val StatusRedDark = Color(0xFFFFB4AD)
